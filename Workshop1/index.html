@@ -1,68 +1,172 @@
+
 <!DOCTYPE html>
 <html>
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Student Learning resourse platform</title>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Brainscape</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-	<header>
-			<nav>
-		        <h1><a href="#" class="logo">BrainScape</a></h1>
-		        <div class="nav-links">
-			        <a href = "">Home</a>
-			        <a href = "">Enrolled Classes</a>
-			        <a href = "">Browse New Courses</a>
-			        <a href = "">Explore Resources</a>
-			        <a href = "">Teachers</a>
-			        <a href = "">Account</a>
-			    </div>
-			</nav>
-	</header>
-	<main>
-		<section id="course">
-			<article>
-				<h2>Machine Learning code</h2>
-				<p>
-					Discover the fundamentals of Machine Learning and learn how computers identify patterns, analyse data, and make predictions. Explore popular algorithms, work with real-world datasets, and build your first intelligent models.
-				</p>
-			</article>
-			<article>
-				<h2>Object Oriented Programming</h2>
-				<p>
-					Learn how to write clean, organised, and reusable code using Object-Oriented Programming. Understand classes, objects, inheritance, polymorphism, and encapsulation through practical examples and hands-on coding exercises.
-				</p>
-			</article>
-				<article>
-				<h2>Web Development</h2>
-				<p>
-					Turn your ideas into functional websites. Learn HTML, CSS, and JavaScript while exploring responsive layouts, interactive elements, and modern web development practices. Build projects and bring your creativity to life.
-				</p>
-			</article>
-				<article>
-				<h2>DataBase Management</h2>
-				<p>
-					Learn how data is stored, organised, and managed. Explore relational databases, SQL queries, database design, and data relationships while gaining practical experience with MySQL.
-				</p>
-			</article>
-				<article>
-				<h2>Artifical Intelligence</h2>
-				<p>
-					Explore the world of Artificial Intelligence and understand how intelligent systems work. Discover AI applications, natural language processing, neural networks, and the possibilities of building AI-powered solutions.
-				</p>
-			</article>
 
-		</section>
-		<section>
-			
-		</section>
-		<section>
-			
-		</section>
-	</main>
-	<footer>
-		
-	</footer>
+<body>
+    <header id="home">
+        <nav>
+            <h1><a href="#home" class="logo">BrainScape</a></h1>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#course">Enrolled Classes</a>
+                <a href="#course">Browse New Courses</a>
+                <a href="#resources">Explore Resources</a>
+                <a href="#sidebar">Learning Corner</a>
+                <a href="#account">Account</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="main-layout">
+
+            <section id="course">
+
+                <article class="card">
+                    <h2 class="ml-header">Machine Learning code</h2>
+                    <p>
+                        Discover the fundamentals of Machine Learning and learn how computers identify patterns, analyse data, and make predictions. Explore popular algorithms, work with real-world datasets, and build your first intelligent models.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h2 class="oop-header">Object Oriented Programming</h2>
+                    <p>
+                        Learn how to write clean, organised, and reusable code using Object-Oriented Programming. Understand classes, objects, inheritance, polymorphism, and encapsulation through practical examples and hands-on coding exercises.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h2 class="web-header">Web Development</h2>
+                    <p>
+                        Turn your ideas into functional websites. Learn HTML, CSS, and JavaScript while exploring responsive layouts, interactive elements, and modern web development practices. Build projects and bring your creativity to life.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h2 class="dbms-header">DataBase Management</h2>
+                    <p>
+                        Learn how data is stored, organised, and managed. Explore relational databases, SQL queries, database design, and data relationships while gaining practical experience with MySQL.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h2 class="ai-header">Artifical Intelligence</h2>
+                    <p>
+                        Explore the world of Artificial Intelligence and understand how intelligent systems work. Discover AI applications, natural language processing, neural networks, and the possibilities of building AI-powered solutions.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h2 class="cybersecurity-header">Cybersecurity Fundamentals</h2>
+                    <p>
+                        Learn how to protect systems, networks, and sensitive information from cyber threats. Explore encryption, network security, ethical hacking, and common vulnerabilities while understanding how to keep digital environments safe.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h2 class="cloud-header">Cloud Computing</h2>
+                    <p>
+                        Discover how cloud platforms work and how businesses store, manage, and access data online. Learn about cloud infrastructure, virtual machines, storage services, and deployment using platforms such as AWS and Microsoft Azure.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h2 class="data-header">Data Science and analytics</h2>
+                    <p>
+                        Learn how to collect, process, and analyse data to uncover useful insights. Explore Python, data visualisation, statistical techniques, and libraries like Pandas and NumPy through practical examples.
+                    </p>
+                </article>
+
+            </section>
+
+            <aside id="sidebar">
+
+                <h2>Learning Corner</h2>
+
+                <section>
+                    <h3>Daily Learning Tips</h3>
+                    <p>
+                        Practice everyday, Even if its just for 10 mins.
+                    </p>
+                </section>
+
+                <section>
+                    <h3>Quick Resourses</h3>
+                    <a href="https://www.w3schools.com/">W3Schools</a>
+                </section>
+
+                <section>
+                    <h3>Today's Goals</h3>
+                    <ul>
+                        <li>Complete one exersise</li>
+                        <li>Read One Tutorial</li>
+                        <li>Review previous lessons</li>
+                    </ul>
+                </section>
+
+            </aside>
+
+        </div>
+        <section id="resources">
+            <h2>Featured Learning Resources</h2>
+            <div id="resource-grid">
+            <article class="resource-card">
+                <figure>
+                    <img src="assets/python.jpg" alt="Python Programming Language">
+                    <figcaption>Learn Python Programming</figcaption>
+                </figure>
+                <h3>Python For Beginners</h3>
+                <p>Start learning Python, from basic to advanced</p>
+            </article>
+            <article class="resource-card">
+                <figure>
+                    <img src="assets/WebDev.jpg" alt="Web Development">
+                    <figcaption>Learn Web Development</figcaption>
+                </figure>
+                <h3>Web Development for beginners</h3>
+                <p>From writing basic html and css to fully fletched websites</p>
+            </article>
+            <article class="resource-card">
+                <figure>
+                    <img src="assets/database.jpg" alt="Database Management">
+                    <figcaption>Learn Database Queries</figcaption>
+                </figure>
+                <h3>Database Management for beginners</h3>
+                <p>Learn to manage a database from scratch</p>
+            </article>
+        </div>
+        </section>
+        <section id="media">
+            <h2>Learning Media</h2>
+            <article>
+                <h3>HTML and CSS</h3>
+                <video controls>
+                    <source src="assets/video.mp4" type="video/mp4">
+                        Your browser does not support the video type.
+                </video>
+            </article>
+            <article>
+                <h3>FAH</h3>
+                <audio controls>
+                    <source src="fah.mp3" type="audio/mpeg">
+                        Your browser does not support this audio type.
+                </audio>
+            </article>
+        </section>
+    </main>
+
+    <footer id="account">
+        <p> Brainscape - Student Learning Resource Platform </p>
+        <p> Learn and remove the L </p>
+        <p> Asmit Kharel </p>
+    </footer>
 </body>
 </html>
