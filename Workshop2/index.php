@@ -86,30 +86,30 @@ $featuredCourses = [
             <div class="content">
 
                 <section id="course">
-                    <? foreach ($featuredCourses as $course): ?>
+                    <?php foreach ($featuredCourses as $course): ?>
                     <article class="card">
                         <h2><?= $course["title"] ?></h2>
                         <h2><?= $course["description"] ?></h2> 
                         <h2><?= $course["category"] ?></h2>   
                     </article>
-                    <? endforeach; ?>
+                    <?php endforeach; ?>
                 </section>
                 <section>
                     <h2>Beginner Courses</h2>
-                    <? foreach($beginnerCourses as $course):?>
+                    <?php foreach($beginnerCourses as $course):?>
                         <article class="card">
                             <h2><?= $course["title"] ?></h2>
                             <h2><?= $course["description"] ?></h2> 
                             <h2><?= $course["category"] ?></h2>   
                         </article>
-                    <? endforeach; ?>
+                    <?php endforeach; ?>
                 </section>
                 <section>
                     <h2>Courses at a glance</h2>
                     <ul>
-                        <? foreach ($courseSummary as $summary): ?>
+                        <?php foreach ($courseSummary as $summary): ?>
                             <li><?= $summary ?></li>
-                        <? endforeach ?>
+                        <?php endforeach ?>
                     </ul>
                 </section>
 
